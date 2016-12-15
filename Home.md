@@ -6,13 +6,13 @@ Hello and welcome to the TurtleMap Wiki. Here, I'll try to explain and document 
 
 This is a straight forward way of learning how to use TurtleMap.
 
-* [TurtleMap for Dummies Part 1](turtlemap-for-dummies-1) - Covers core concepts, and installation
+* [TurtleMap for Dummies Part 1](TurtleMap-For-Dummies-1) - Covers core concepts, and installation
 
 # Detailed Reference
 
 This is a breakdown of each class, it's methods and it's APIs, for quick lookup.
 
-* [Region](region)
+* [Region](Region)
 * Region API
 * Region Pager Base
 * Region Pager Lua
