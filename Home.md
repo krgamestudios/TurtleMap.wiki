@@ -12,8 +12,7 @@ This is a straight forward way of learning how to use TurtleMap.
 
 This is a breakdown of each class, it's methods and it's APIs, for quick lookup.
 
-* Global Variables And Their Uses
-* Region
+* [Region](region)
 * Region API
 * Region Pager Base
 * Region Pager Lua
