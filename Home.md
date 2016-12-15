@@ -6,7 +6,7 @@ Hello and welcome to the TurtleMap Wiki. Here, I'll try to explain and document 
 
 This is a straight forward way of learning how to use TurtleMap.
 
-* [TurtleMap for Dummies Part 1](turlemap-for-dummies-1) - Cover core concepts, and installation
+* [TurtleMap for Dummies Part 1](turtlemap-for-dummies-1) - Covers core concepts, and installation
 
 # Detailed Reference
 
