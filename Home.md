@@ -14,7 +14,7 @@ This is a breakdown of each class, it's methods and it's APIs, for quick lookup.
 
 * [Region](Region)
 * [Region API](Region-API)
-* Region Pager Base
+* [Region Pager Base](Region-Pager-Base)
 * Region Pager Lua
 * Region Pager API
 * Tile Sheet
